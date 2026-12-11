@@ -1,0 +1,9 @@
+backend/.venv/
+backend/model_cache/
+backend/runtime/
+__pycache__/
+.pytest_cache/
+node_modules/
+frontend/dist/
+data/librispeech/
+eval/cache/

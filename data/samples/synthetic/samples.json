@@ -1,0 +1,37 @@
+[
+    {
+        "id":  "hortense_1",
+        "file":  "hortense_1.wav",
+        "voice":  "Microsoft Hortense Desktop",
+        "text":  "Le traitement du signal audio permet de transformer une voix tout en gardant le sens des phrases prononcées.",
+        "synthetic":  true
+    },
+    {
+        "id":  "hortense_2",
+        "file":  "hortense_2.wav",
+        "voice":  "Microsoft Hortense Desktop",
+        "text":  "Ce matin, nous avons enregistré plusieurs phrases afin de mesurer la qualité de la transcription automatique.",
+        "synthetic":  true
+    },
+    {
+        "id":  "hortense_3",
+        "file":  "hortense_3.wav",
+        "voice":  "Microsoft Hortense Desktop",
+        "text":  "La réunion commencera à dix heures dans la salle du laboratoire, au deuxième étage du bâtiment.",
+        "synthetic":  true
+    },
+    {
+        "id":  "zira_1",
+        "file":  "zira_1.wav",
+        "voice":  "Microsoft Zira Desktop",
+        "text":  "Speech processing lets us change the voice of a speaker while keeping the meaning of every sentence.",
+        "synthetic":  true
+    },
+    {
+        "id":  "zira_2",
+        "file":  "zira_2.wav",
+        "voice":  "Microsoft Zira Desktop",
+        "text":  "This morning we recorded several sentences in order to measure the quality of automatic transcription.",
+        "synthetic":  true
+    }
+]

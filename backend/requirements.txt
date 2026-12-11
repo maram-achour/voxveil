@@ -1,0 +1,24 @@
+# Versions vérifiées le 2026-10-19 sur Windows 11, Python 3.12, processeur seul.
+# torch et torchaudio s'installent depuis l'index CPU de PyTorch (voir README) :
+#   pip install torch==2.14.1 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
+
+# Traitement du signal et tests (étape 1)
+numpy==2.5.4
+scipy==1.18.1
+soundfile==0.14.0
+pytest==9.1.1
+
+# Modèles de mesure (étape 2)
+speechbrain==1.1.2
+faster-whisper==1.2.1
+jiwer==4.0.0
+
+# Banc d'évaluation (étape 4)
+matplotlib==3.11.2
+
+# Backend (étape 2)
+fastapi==0.149.0
+uvicorn[standard]==0.54.0
+python-multipart==0.0.32
+httpx==0.28.1
