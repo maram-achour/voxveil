@@ -1,12 +1,9 @@
 # VoxVeil — anonymisation vocale mesurée
 
-Mini-projet *Traitement et codage audio*. Thématiques : 4 (transformation de la voix), 14 (identification du
-locuteur), 2 (transcription), 12 (VAD).
-
 VoxVeil transforme une voix pour qu'un système de reconnaissance du locuteur ne l'identifie plus, tout en
 gardant la parole compréhensible. La transformation (analyse-synthèse LPC + coefficient de McAdams) est
-implémentée par nous ; les modèles préentraînés (ECAPA, Whisper) servent uniquement à mesurer le résultat.
-Nous n'avons entraîné aucun modèle.
+entièrement implémentée dans ce projet ; les modèles préentraînés (ECAPA, Whisper) servent uniquement à mesurer le résultat.
+Aucun modèle n'a été entraîné.
 
 ## État d'avancement
 
@@ -74,9 +71,9 @@ la réduction de bruit et le gain automatique du navigateur sont désactivés.
 
 ### Scénario de démonstration (≈ 5 min)
 
-1. **Voix enrôlées** : l'enseignant crée sa fiche (consentement), lit 8 à 10 s de texte au micro. Enrôler aussi
-   1 ou 2 membres du groupe pour que l'identification ait des concurrents.
-2. **Studio → Micro** : il lit une autre phrase (saisir le texte dans « Texte prononcé »).
+1. **Voix enrôlées** : une personne crée sa fiche (consentement), lit 8 à 10 s de texte au micro. Enrôler aussi
+   1 ou 2 autres personnes pour que l'identification ait des concurrents.
+2. **Studio → Micro** : la même personne lit une autre phrase (saisir le texte dans « Texte prononcé »).
 3. **Appliquer le masque** (α = 0,8), écouter en A/B avec `X`.
 4. **Mesurer** : « reconnu » avant, score après transformation sous le seuil, transcription conservée.
    Si l'avertissement « reste en tête » s'affiche, refaire avec α = 0,7 : c'est la courbe de compromis.
